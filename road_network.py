@@ -69,8 +69,11 @@ def travel_time(network, start, end):
     recursive DFS: return 0 when start == end, return None when no
     path exists, and use a visited set so the search terminates on
     cycles and never reuses a town within one path.
-    """
 
+    Raises ValueError when either town is unknown.
+    """
+    _check_town(network, start)
+    _check_town(network, end)
     queue = [(start, 0)]
     visited = set()
     while queue:
