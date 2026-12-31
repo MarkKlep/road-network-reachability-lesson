@@ -1,0 +1,42 @@
+[
+    {
+        "from": "Alder",
+        "minutes": 10,
+        "to": "Birch"
+    },
+    {
+        "from": "Birch",
+        "minutes": 15,
+        "to": "Cedar"
+    },
+    {
+        "from": "Cedar",
+        "minutes": 20,
+        "to": "Dahlia"
+    },
+    {
+        "from": "Dahlia",
+        "minutes": 25,
+        "to": "Elm"
+    },
+    {
+        "from": "Alder",
+        "minutes": 50,
+        "to": "Elm"
+    },
+    {
+        "from": "Birch",
+        "minutes": 15,
+        "to": "Elm"
+    },
+    {
+        "from": "Elm",
+        "minutes": 0,
+        "to": "Fern"
+    },
+    {
+        "from": "Hill",
+        "minutes": 12,
+        "to": "Ivy"
+    }
+]
